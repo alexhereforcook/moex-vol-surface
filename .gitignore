@@ -1,0 +1,10 @@
+__pycache__/
+data/*/cache/
+.DS_Store
+# downloaded MOEX data and generated pages stay local
+data/*
+!data/.gitkeep
+*_vol_surface.html
+dashboard.html
+*.pdf
+paper_trade/history.csv

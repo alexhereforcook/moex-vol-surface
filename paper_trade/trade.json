@@ -1,0 +1,17 @@
+{
+  "name": "Длинный стрэддл на золото 3950, экспирация 17.12.2026",
+  "opened": "2026-11-13 14:32 МСК",
+  "broker": "Финам, тариф «Стандартный ФОРТС»: 0,45 ₽ за контракт",
+  "exchange_fee_taker_rub": 17.13,
+  "broker_fee_rub": 0.45,
+  "underlying": "GDZ6",
+  "underlying_at_entry": 3940.9,
+  "rub_per_point_at_entry": 82.9803,
+  "expiry": "2026-12-17",
+  "legs": [
+    {"secid": "GD3950BL6", "name": "колл 3950", "type": "C", "strike": 3950, "qty": 1, "entry": 109.2, "bid_at_entry": 94.0},
+    {"secid": "GD3950BX6", "name": "пут 3950",  "type": "P", "strike": 3950, "qty": 1, "entry": 116.7, "bid_at_entry": 91.1}
+  ],
+  "entry_rule": "покупка по рынку (по ask) — цена, по которой сделка гарантированно исполнилась бы в момент входа",
+  "alt_entry_mid": 205.5
+}
